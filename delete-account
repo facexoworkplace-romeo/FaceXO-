@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn how to permanently delete your FaceXO account and associated personal information.">
+
+    <title>FaceXO – How to Delete Your Account</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f6fa;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111827;
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 34px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: #d1d5db;
+            margin-top: 8px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .content {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: #111827;
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #111827;
+            font-size: 21px;
+            margin: 28px 0 12px;
+        }
+
+        h2:first-of-type {
+            margin-top: 25px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ol, ul {
+            margin: 12px 0 20px 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-word;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .email-box {
+            background: #f3f4f6;
+            border-left: 4px solid #2563eb;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .email-address {
+            font-size: 18px;
+            display: inline-block;
+            margin: 5px 0 15px;
+        }
+
+        .warning {
+            background: #fff7ed;
+            border-left: 4px solid #f97316;
+            padding: 18px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .verification {
+            background: #eff6ff;
+            border-left: 4px solid #3b82f6;
+            padding: 18px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .content {
+                padding: 22px;
+            }
+
+            header {
+                padding: 30px 15px;
+            }
+
+            .logo {
+                font-size: 29px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FaceXO</div>
+    <p>Account Deletion Instructions</p>
+</header>
+
+<main class="container">
+
+    <div class="content">
+
+        <h1>FaceXO – How to Delete Your Account</h1>
+
+        <p>
+            FaceXO respects your privacy and gives you the option
+            to permanently delete your account and associated
+            personal information.
+        </p>
+
+        <p>
+            If you no longer wish to use FaceXO, you can request
+            account deletion using either of the methods below.
+        </p>
+
+        <h2>Method 1: Delete Your Account Through the FaceXO App</h2>
+
+        <p>
+            If you can log in to your FaceXO account, follow
+            these steps:
+        </p>
+
+        <ol>
+            <li>Open the <strong>FaceXO</strong> app.</li>
+            <li>Log in to your account.</li>
+            <li>Navigate to <strong>Profile</strong>.</li>
+            <li>Open <strong>Settings</strong>.</li>
+            <li>Select <strong>Manage Account</strong>.</li>
+            <li>Tap <strong>Deactivate or Delete Account</strong>.</li>
+            <li>Select <strong>Delete My Account</strong>.</li>
+            <li>Follow the on-screen instructions to confirm your request.</li>
+        </ol>
+
+        <p>
+            Once confirmed, your account deletion request will
+            be processed.
+        </p>
+
+        <h2>Method 2: Request Account Deletion by Email</h2>
+
+        <p>
+            If you cannot access your FaceXO account or prefer
+            to request deletion by email, send a request to:
+        </p>
+
+        <div class="email-box">
+
+            <p><strong>Account Deletion Email:</strong></p>
+
+            <a class="email-address"
+               href="mailto:delete-account@facexo.com?subject=FaceXO%20Account%20Deletion%20Request">
+                delete-account@facexo.com
+            </a>
+
+            <p><strong>Please include the following information in your email:</strong></p>
+
+            <ul>
+                <li>
+                    <strong>Full Name:</strong>
+                    Your full name registered with FaceXO.
+                </li>
+
+                <li>
+                    <strong>Email Address:</strong>
+                    The email address associated with your FaceXO account.
+                </li>
+
+                <li>
+                    <strong>Phone Number:</strong>
+                    The phone number linked to your FaceXO account.
+                </li>
+            </ul>
+
+            <p>
+                <strong>Email Subject:</strong>
+                FaceXO Account Deletion Request
+            </p>
+
+        </div>
+
+        <p>
+            Our support team will review your request and may
+            contact you if additional information is required.
+        </p>
+
+        <h2>Additional Verification for Verified Accounts</h2>
+
+        <div class="verification">
+
+            <p>
+                For accounts with a verification badge or other
+                verified account status, additional information
+                may be required to confirm account ownership and
+                prevent unauthorized deletion.
+            </p>
+
+            <p>
+                Our team may request further verification before
+                processing the deletion request.
+            </p>
+
+        </div>
+
+        <h2>What Happens When You Delete Your Account?</h2>
+
+        <p>
+            When your account deletion is completed:
+        </p>
+
+        <ul>
+            <li>Your FaceXO account will be permanently deleted.</li>
+
+            <li>
+                Your profile will no longer be accessible to
+                other users.
+            </li>
+
+            <li>
+                Your personal information will be deleted in
+                accordance with our Privacy Policy and applicable
+                data protection laws.
+            </li>
+
+            <li>
+                Your posts, photos, videos, and other
+                account-associated content will be deleted or
+                removed where applicable.
+            </li>
+
+            <li>
+                Certain information may be retained where legally
+                required, for security, fraud prevention, or
+                legitimate legal purposes.
+            </li>
+        </ul>
+
+        <div class="warning">
+
+            <strong>Please note:</strong>
+            Account deletion is permanent and cannot be reversed.
+            You may lose access to your profile and associated content.
+
+        </div>
+
+        <h2>Need Help?</h2>
+
+        <p>
+            If you experience difficulties deleting your account
+            or have questions about the process, contact our
+            support team:
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:delete-account@facexo.com">
+                delete-account@facexo.com
+            </a>
+        </p>
+
+        <p><strong>Platform:</strong> FaceXO</p>
+
+        <p>
+            We are committed to protecting your privacy and
+            making account deletion straightforward.
+        </p>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 FaceXO Innovations Limited. All rights reserved.</p>
+    <p>We respect your privacy and your choices.</p>
+</footer>
+
+</body>
+</html>
