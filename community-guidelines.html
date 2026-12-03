@@ -1,14 +1,15 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>FaceXO Community Guidelines</title>
+    <meta name="description" content="FaceXO Community Guidelines explaining the rules, safety standards and acceptable behaviour expected from users of FaceXO.">
 
-    <meta name="description" content="Read the FaceXO Community Guidelines. Learn how to keep FaceXO safe, respectful and welcoming for everyone.">
     <meta name="robots" content="index, follow">
+
+    <title>FaceXO Community Guidelines</title>
 
     <style>
         * {
@@ -35,7 +36,7 @@
             padding: 45px 55px;
             background: #ffffff;
             border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 20px rgba(0,0,0,.05);
         }
 
         header {
@@ -51,20 +52,27 @@
             line-height: 1.3;
         }
 
+        .company {
+            font-weight: 600;
+            color: #343a40;
+        }
+
+        .updated {
+            color: #777777;
+            font-size: 14px;
+        }
+
         h2 {
-            margin-top: 38px;
-            margin-bottom: 15px;
+            margin: 38px 0 15px;
             padding-bottom: 9px;
             border-bottom: 1px solid #e8e8e8;
             color: #171923;
             font-size: 22px;
             line-height: 1.4;
-            scroll-margin-top: 20px;
         }
 
         h3 {
-            margin-top: 25px;
-            margin-bottom: 10px;
+            margin: 25px 0 10px;
             color: #292f3a;
             font-size: 17px;
         }
@@ -73,7 +81,8 @@
             margin: 10px 0 16px;
         }
 
-        ul, ol {
+        ul,
+        ol {
             margin: 10px 0 20px;
             padding-left: 25px;
         }
@@ -93,17 +102,6 @@
             text-decoration: underline;
         }
 
-        .company {
-            font-weight: 600;
-            color: #343a40;
-        }
-
-        .metadata {
-            color: #777777;
-            font-size: 14px;
-            margin: 4px 0;
-        }
-
         .toc {
             margin: 25px 0 35px;
             padding: 22px 25px;
@@ -115,7 +113,7 @@
         .toc h2 {
             margin: 0 0 12px;
             padding: 0;
-            border: none;
+            border: 0;
             font-size: 19px;
         }
 
@@ -131,32 +129,30 @@
             break-inside: avoid;
         }
 
-        .notice {
-            padding: 16px 20px;
-            margin: 20px 0;
+        .contact-details {
+            padding: 20px;
             background: #f5f7fb;
-            border-left: 4px solid #2459c4;
-            border-radius: 5px;
+            border-radius: 8px;
         }
 
         footer {
             margin-top: 45px;
             padding-top: 20px;
-            border-top: 1px solid #eeeeee;
+            border-top: 1px solid #e8e8e8;
+            text-align: center;
             color: #777777;
             font-size: 13px;
-            text-align: center;
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 650px) {
             .container {
                 margin: 0;
-                padding: 28px 20px;
+                padding: 25px 18px;
                 border-radius: 0;
             }
 
             h1 {
-                font-size: 27px;
+                font-size: 26px;
             }
 
             h2 {
@@ -167,668 +163,645 @@
                 columns: 1;
             }
         }
+
+        @media print {
+            body {
+                background: #ffffff;
+            }
+
+            .container {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            a {
+                color: inherit;
+            }
+        }
     </style>
 </head>
 
 <body>
 
-<div class="container">
+<main class="container">
 
     <header>
         <h1>FaceXO Community Guidelines</h1>
-
-        <p class="metadata">
-            Operated by FaceXO Innovations Limited
-        </p>
-
-        <p class="metadata">
-            Effective Date: 3 December 2026
-        </p>
-
-        <p>
-            FaceXO is a platform designed to bring people together through
-            social networking, messaging, video sharing, live broadcasting,
-            marketplace discovery and other digital experiences.
-        </p>
-
-        <p>
-            These Community Guidelines explain the behaviour and content
-            expected from everyone using FaceXO. Our goal is to maintain
-            a safe, respectful and welcoming environment for all users.
-        </p>
+        <p class="company">Company: FaceXO Innovations Limited</p>
+        <p class="company">Application: FaceXO</p>
+        <p class="updated">Effective Date: 3 December 2026</p>
+        <p class="updated">Last Updated: 3 December 2026</p>
     </header>
 
-    <div class="toc">
+    <nav class="toc" aria-label="Community Guidelines Table of Contents">
         <h2>Table of Contents</h2>
-
         <ol>
-            <li><a href="#purpose">Our Community Principles</a></li>
-            <li><a href="#respect">Respectful Behaviour</a></li>
-            <li><a href="#harassment">Harassment and Bullying</a></li>
-            <li><a href="#hate">Hateful Conduct and Discrimination</a></li>
-            <li><a href="#child-safety">Child Safety and Protection</a></li>
-            <li><a href="#sexual">Sexual and Explicit Content</a></li>
-            <li><a href="#violence">Violence and Dangerous Activities</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#respect">Be Respectful to Other Users</a></li>
+            <li><a href="#hate-speech">Hate Speech and Discrimination</a></li>
+            <li><a href="#violence">Violence, Threats and Dangerous Activities</a></li>
+            <li><a href="#child-safety">Child Safety and Protection of Minors</a></li>
+            <li><a href="#sexual-content">Sexual Content and Nudity</a></li>
+            <li><a href="#dating">Dating and Compatibility Guidelines</a></li>
             <li><a href="#privacy">Privacy and Personal Information</a></li>
-            <li><a href="#fraud">Fraud, Scams and Deception</a></li>
-            <li><a href="#spam">Spam and Platform Manipulation</a></li>
-            <li><a href="#intellectual-property">Intellectual Property</a></li>
-            <li><a href="#messaging">Private Messaging and Communication</a></li>
+            <li><a href="#impersonation">Fake Accounts and Impersonation</a></li>
+            <li><a href="#scams">Spam, Scams and Fraud</a></li>
             <li><a href="#marketplace">Marketplace Guidelines</a></li>
-            <li><a href="#dating">Dating and Matching Guidelines</a></li>
-            <li><a href="#broadcasting">Live Broadcasting and Video Content</a></li>
-            <li><a href="#misinformation">Misleading and Harmful Information</a></li>
-            <li><a href="#accounts">Account Integrity</a></li>
-            <li><a href="#reporting">Reporting and Blocking</a></li>
-            <li><a href="#moderation">Content Moderation and Enforcement</a></li>
-            <li><a href="#appeals">Appeals and Reviews</a></li>
+            <li><a href="#copyright">Copyright and Intellectual Property</a></li>
+            <li><a href="#content-quality">Content Quality and Authenticity</a></li>
+            <li><a href="#messages">Private Messages and Communications</a></li>
+            <li><a href="#calls">Voice and Video Calls</a></li>
+            <li><a href="#broadcasting">Live Broadcasting Guidelines</a></li>
+            <li><a href="#self-harm">Self-Harm and Suicide Prevention</a></li>
+            <li><a href="#illegal-activities">Dangerous Organisations and Illegal Activities</a></li>
+            <li><a href="#reporting">Reporting Content and Users</a></li>
+            <li><a href="#blocking">Blocking and Protecting Yourself</a></li>
+            <li><a href="#enforcement">Enforcement and Account Restrictions</a></li>
+            <li><a href="#appeals">Appeals and Complaints</a></li>
+            <li><a href="#commitment">Our Commitment to a Safer Community</a></li>
+            <li><a href="#changes">Changes to These Guidelines</a></li>
             <li><a href="#contact">Contact Information</a></li>
         </ol>
-    </div>
+    </nav>
 
-    <section id="purpose">
-        <h2>1. Our Community Principles</h2>
+    <section id="introduction">
+        <h2>1. Introduction</h2>
 
-        <p>
-            Every person using FaceXO should be able to participate without
-            fear of harassment, exploitation, discrimination or abuse.
-        </p>
+        <p>Welcome to FaceXO!</p>
 
-        <p>We expect users to:</p>
+        <p>FaceXO is a social networking and digital platform designed to help people connect, communicate, share content, discover products, participate in communities and interact with others.</p>
+
+        <p>Our goal is to create a safe, respectful, inclusive and enjoyable environment for everyone.</p>
+
+        <p>These Community Guidelines explain the behaviour expected from all FaceXO users and the types of content and activities that are not permitted on the platform.</p>
+
+        <p>By creating an account or using FaceXO, you agree to follow these Guidelines, our Terms of Service and applicable laws.</p>
+
+        <p>These Guidelines apply to all areas of FaceXO, including:</p>
 
         <ul>
-            <li>Treat other users with dignity and respect.</li>
-            <li>Communicate honestly and responsibly.</li>
-            <li>Respect the privacy and boundaries of others.</li>
-            <li>Share content that is lawful and appropriate.</li>
-            <li>Respect different opinions, backgrounds and experiences.</li>
-            <li>Use FaceXO features responsibly.</li>
-            <li>Report harmful behaviour when they encounter it.</li>
+            <li>User profiles and profile photographs.</li>
+            <li>Posts, comments and reactions.</li>
+            <li>Photographs, videos and voice notes.</li>
+            <li>Private messages and chats.</li>
+            <li>One-to-one voice and video calls.</li>
+            <li>Live video broadcasts.</li>
+            <li>Marketplace listings and buyer-seller interactions.</li>
+            <li>Dating profiles, matching and compatibility features.</li>
+            <li>Any other communication or content-sharing features available on FaceXO.</li>
         </ul>
     </section>
 
     <section id="respect">
-        <h2>2. Respectful Behaviour</h2>
+        <h2>2. Be Respectful to Other Users</h2>
 
-        <p>
-            FaceXO encourages healthy conversations, positive interactions
-            and respectful disagreement.
-        </p>
+        <p>We expect everyone to treat other users with dignity and respect.</p>
 
         <p>You must not:</p>
 
         <ul>
-            <li>Threaten or intimidate other users.</li>
-            <li>Deliberately provoke or target people with abusive behaviour.</li>
+            <li>Harass, threaten, intimidate or bully other users.</li>
+            <li>Use abusive, degrading or humiliating language to target someone.</li>
+            <li>Encourage others to attack, threaten or harass another person.</li>
             <li>Repeatedly contact someone who has asked you to stop.</li>
-            <li>Use insulting or degrading language to attack another person.</li>
-            <li>Encourage others to harass or target an individual.</li>
-            <li>Use FaceXO to organise harassment campaigns.</li>
-        </ul>
-    </section>
-
-    <section id="harassment">
-        <h2>3. Harassment and Bullying</h2>
-
-        <p>
-            Harassment, bullying, stalking and intimidation are not permitted.
-        </p>
-
-        <p>Prohibited behaviour includes:</p>
-
-        <ul>
-            <li>Repeated unwanted messages or contact.</li>
-            <li>Threatening or intimidating another person.</li>
-            <li>Publishing content intended to humiliate or degrade someone.</li>
-            <li>Sharing private conversations to harass or threaten someone.</li>
-            <li>Encouraging others to attack another user's account.</li>
-            <li>Stalking or monitoring another person without permission.</li>
-            <li>Threatening to publish someone's private or intimate information.</li>
-        </ul>
-    </section>
-
-    <section id="hate">
-        <h2>4. Hateful Conduct and Discrimination</h2>
-
-        <p>
-            FaceXO does not permit content or behaviour that promotes hatred,
-            discrimination or violence against individuals or groups.
-        </p>
-
-        <p>
-            This includes attacks based on race, ethnicity, nationality,
-            religion, sex, gender, sexual orientation, disability, age or
-            other protected characteristics.
-        </p>
-
-        <p>You must not:</p>
-
-        <ul>
-            <li>Promote hatred or violence against a protected group.</li>
-            <li>Use dehumanising slurs or degrading attacks.</li>
-            <li>Encourage exclusion, persecution or discrimination.</li>
-            <li>Promote organisations or movements that advocate violence or hatred.</li>
-        </ul>
-    </section>
-
-    <section id="child-safety">
-        <h2>5. Child Safety and Protection</h2>
-
-        <p>
-            Protecting children is a priority for FaceXO. We do not tolerate
-            child exploitation, abuse or sexualisation.
-        </p>
-
-        <p>Strictly prohibited content and conduct include:</p>
-
-        <ul>
-            <li>Child sexual abuse material (CSAM).</li>
-            <li>Sexual exploitation or grooming of minors.</li>
-            <li>Sexual solicitation involving anyone under 18.</li>
-            <li>Sharing, requesting or distributing sexual images of minors.</li>
-            <li>Encouraging minors to engage in sexual activity.</li>
-            <li>Threatening or blackmailing minors.</li>
-            <li>Using the platform to arrange exploitation or trafficking of children.</li>
-            <li>Content that encourages or facilitates child abuse.</li>
+            <li>Share personal information about another person to embarrass, threaten or harm them.</li>
+            <li>Engage in targeted harassment based on someone's personal characteristics.</li>
+            <li>Impersonate another person to damage their reputation.</li>
         </ul>
 
-        <p>
-            Users must not attempt to bypass age restrictions or misrepresent
-            their age to access restricted features.
-        </p>
-
-        <div class="notice">
-            <strong>Important:</strong>
-            Dating and matching features are strictly limited to eligible
-            users aged 18 and above. Users under 18 must not access or
-            participate in these features.
-        </div>
-
-        <p>
-            We may remove content, restrict accounts and report suspected
-            child exploitation or abuse to appropriate authorities or
-            organisations where required or appropriate.
-        </p>
+        <p>Disagreements are allowed, but threats, intimidation and abusive behaviour are not.</p>
     </section>
 
-    <section id="sexual">
-        <h2>6. Sexual and Explicit Content</h2>
+    <section id="hate-speech">
+        <h2>3. Hate Speech and Discrimination</h2>
 
-        <p>
-            Users must not use FaceXO to distribute sexually exploitative
-            or non-consensual material.
-        </p>
+        <p>FaceXO does not permit content or behaviour that promotes hatred, discrimination or violence against individuals or groups.</p>
 
         <p>Prohibited content includes:</p>
 
         <ul>
-            <li>Child sexual abuse material.</li>
-            <li>Non-consensual intimate images or videos.</li>
-            <li>Sexual content involving minors.</li>
-            <li>Sexual exploitation, coercion or blackmail.</li>
-            <li>Threats to publish intimate images.</li>
-            <li>Sexually explicit material shared with someone who has not consented.</li>
-            <li>Sexual content displayed in public areas where it is not permitted.</li>
+            <li>Attacks based on race, ethnicity, nationality or religion.</li>
+            <li>Dehumanising or degrading language directed at protected groups.</li>
+            <li>Promoting discrimination or exclusion through threats or intimidation.</li>
+            <li>Encouraging violence against individuals or communities.</li>
+            <li>Promoting extremist hatred or violent discrimination.</li>
         </ul>
 
-        <p>
-            Consent must be freely given. Sharing or recording intimate
-            material without the permission of the people involved is not
-            permitted.
-        </p>
+        <p>Users may express opinions and participate in discussions, provided they do not cross into harassment, threats or prohibited hate speech.</p>
     </section>
 
     <section id="violence">
-        <h2>7. Violence and Dangerous Activities</h2>
+        <h2>4. Violence, Threats and Dangerous Activities</h2>
 
-        <p>
-            FaceXO does not allow content that promotes, threatens or
-            encourages serious physical harm.
-        </p>
+        <p>You must not use FaceXO to threaten, encourage, promote or glorify violence against individuals or groups.</p>
+
+        <p>Prohibited activities include:</p>
+
+        <ul>
+            <li>Threatening to harm or kill another person.</li>
+            <li>Encouraging physical attacks or violent behaviour.</li>
+            <li>Promoting terrorism or violent extremist activity.</li>
+            <li>Sharing content intended to organise violent acts.</li>
+            <li>Encouraging self-harm or suicide.</li>
+            <li>Promoting dangerous challenges that could cause serious injury or death.</li>
+            <li>Threatening or encouraging harm to animals.</li>
+        </ul>
+
+        <p>Content involving violence may be removed where it is threatening, exploitative, gratuitously graphic or otherwise violates these Guidelines.</p>
+    </section>
+
+    <section id="child-safety">
+        <h2>5. Child Safety and Protection of Minors</h2>
+
+        <p>FaceXO takes child safety seriously.</p>
+
+        <p>Users must not:</p>
+
+        <ul>
+            <li>Create, upload, request, distribute or share child sexual abuse material.</li>
+            <li>Sexualise, exploit or groom minors.</li>
+            <li>Engage minors in sexually inappropriate conversations.</li>
+            <li>Request intimate photographs or videos from minors.</li>
+            <li>Use FaceXO to arrange sexual contact with a minor.</li>
+            <li>Encourage minors to meet strangers in unsafe circumstances.</li>
+            <li>Share content that exploits, abuses or endangers children.</li>
+        </ul>
+
+        <p>Any suspected child sexual exploitation or abuse may result in immediate account suspension or termination and reporting to relevant authorities or child protection organisations where required or appropriate.</p>
+
+        <p>Users must not attempt to bypass age restrictions.</p>
+
+        <h3>Age Restrictions</h3>
+
+        <p>FaceXO is intended for users aged 13 and above, subject to any higher minimum age required by local law or applicable platform rules.</p>
+
+        <p>Dating and compatibility features are strictly restricted to users aged 18 and above.</p>
+
+        <p>Users must provide truthful age information. Accounts suspected of violating age restrictions may be restricted, suspended or removed.</p>
+    </section>
+
+    <section id="sexual-content">
+        <h2>6. Sexual Content and Nudity</h2>
+
+        <p>FaceXO does not permit sexually exploitative or abusive content.</p>
 
         <p>Prohibited content includes:</p>
 
         <ul>
-            <li>Threats to kill or physically harm another person.</li>
-            <li>Content encouraging violent attacks.</li>
-            <li>Promotion of terrorism or violent extremist activity.</li>
-            <li>Graphic violence shared to shock, threaten or glorify cruelty.</li>
-            <li>Instructions intended to facilitate serious physical harm.</li>
-            <li>Promotion of human trafficking or forced labour.</li>
-            <li>Content encouraging suicide or self-harm.</li>
+            <li>Sexual content involving minors in any form.</li>
+            <li>Non-consensual intimate images or videos.</li>
+            <li>Sexual exploitation or trafficking.</li>
+            <li>Sexually explicit content involving coercion or abuse.</li>
+            <li>Unwanted sexual messages or requests.</li>
+            <li>Sharing intimate content without the person's consent.</li>
+            <li>Sexual threats or blackmail.</li>
+            <li>Content promoting sexual violence.</li>
         </ul>
+
+        <p>Users must respect other people's boundaries and consent.</p>
+    </section>
+
+    <section id="dating">
+        <h2>7. Dating and Compatibility Guidelines</h2>
+
+        <p>FaceXO dating and compatibility features are intended exclusively for adults aged 18 and above.</p>
+
+        <p>Users participating in dating features must:</p>
+
+        <ul>
+            <li>Provide truthful profile information.</li>
+            <li>Respect other users' relationship preferences.</li>
+            <li>Communicate honestly and respectfully.</li>
+            <li>Respect rejection and personal boundaries.</li>
+            <li>Avoid harassment, manipulation, threats or unwanted sexual advances.</li>
+            <li>Avoid creating fake identities or misleading dating profiles.</li>
+            <li>Report suspicious, abusive or fraudulent accounts.</li>
+        </ul>
+
+        <p>Dating features must not be used to:</p>
+
+        <ul>
+            <li>Exploit or financially manipulate other users.</li>
+            <li>Engage in romance scams.</li>
+            <li>Request money through deception.</li>
+            <li>Harass people who decline a match.</li>
+            <li>Share another user's private dating information without permission.</li>
+            <li>Threaten or blackmail someone using intimate content.</li>
+        </ul>
+
+        <p>Dating profiles and interactions are intended for eligible adult users. Users should exercise caution when arranging meetings with people they first met online.</p>
     </section>
 
     <section id="privacy">
         <h2>8. Privacy and Personal Information</h2>
 
-        <p>
-            Respecting other people's privacy is essential to a safe
-            community.
-        </p>
+        <p>Respect the privacy of other FaceXO users.</p>
+
+        <p>You must not share another person's private information without their permission.</p>
+
+        <p>Prohibited activities include:</p>
+
+        <ul>
+            <li>Publishing someone's home address or private phone number to intimidate them.</li>
+            <li>Sharing private photographs or conversations without permission.</li>
+            <li>Distributing personal documents or financial information belonging to another person.</li>
+            <li>Recording or sharing private calls without appropriate consent.</li>
+            <li>Impersonating another user to obtain personal information.</li>
+            <li>Using FaceXO to stalk, monitor or intimidate someone.</li>
+        </ul>
+
+        <p>Do not share your passwords, verification codes or sensitive account information with other users.</p>
+    </section>
+
+    <section id="impersonation">
+        <h2>9. Fake Accounts, Impersonation and Misrepresentation</h2>
+
+        <p>Users must provide accurate information and must not mislead others about their identity or intentions.</p>
 
         <p>You must not:</p>
 
         <ul>
-            <li>Publish another person's home address or private contact details without permission or a lawful basis.</li>
-            <li>Share private documents or identity information belonging to someone else.</li>
-            <li>Expose private messages to threaten, blackmail or harass someone.</li>
-            <li>Collect or sell other users' personal information.</li>
-            <li>Use FaceXO to dox, stalk or intimidate people.</li>
-            <li>Record or broadcast people in circumstances where consent is required by law without obtaining it.</li>
+            <li>Pretend to be another person.</li>
+            <li>Create accounts using another person's photographs without permission.</li>
+            <li>Impersonate celebrities, public figures, businesses or organisations.</li>
+            <li>Create fake verification badges or misrepresent your verification status.</li>
+            <li>Operate accounts for fraudulent purposes.</li>
+            <li>Use fake identities to deceive, harass or exploit others.</li>
+            <li>Misrepresent products, services or business affiliations.</li>
         </ul>
 
-        <p>
-            Users should also take care when sharing their own personal
-            information online.
-        </p>
+        <p>FaceXO may restrict or remove accounts involved in impersonation, identity fraud or misleading activity.</p>
     </section>
 
-    <section id="fraud">
-        <h2>9. Fraud, Scams and Deception</h2>
+    <section id="scams">
+        <h2>10. Spam, Scams and Fraud</h2>
 
-        <p>
-            FaceXO does not permit fraudulent or deceptive activity.
-        </p>
+        <p>FaceXO must not be used to deceive, defraud or manipulate other users.</p>
 
-        <p>Prohibited conduct includes:</p>
+        <p>Prohibited activities include:</p>
 
         <ul>
-            <li>Impersonating another person or organisation.</li>
-            <li>Phishing or attempting to steal login credentials.</li>
-            <li>Romance scams and deceptive dating activity.</li>
-            <li>Fake investment opportunities or fraudulent financial schemes.</li>
-            <li>Misrepresenting products or services for financial gain.</li>
-            <li>Creating fake giveaways or prize promotions.</li>
-            <li>Using false identities to deceive other users.</li>
-            <li>Requesting money through dishonest or misleading claims.</li>
+            <li>Phishing and fraudulent links.</li>
+            <li>Fake investment opportunities.</li>
+            <li>Pyramid schemes and deceptive money-making schemes.</li>
+            <li>Romance scams.</li>
+            <li>Fake giveaways and prize scams.</li>
+            <li>Requests for money using false identities or fabricated emergencies.</li>
+            <li>Repeated unsolicited promotional messages.</li>
+            <li>Artificially increasing likes, followers, reactions or engagement.</li>
+            <li>Automated spam accounts.</li>
+            <li>Attempts to steal passwords, verification codes or account credentials.</li>
         </ul>
 
-        <p>
-            Users should be cautious when sending money, sharing personal
-            information or conducting transactions with people they meet
-            online.
-        </p>
-    </section>
-
-    <section id="spam">
-        <h2>10. Spam and Platform Manipulation</h2>
-
-        <p>
-            FaceXO is intended for genuine interaction. Artificially
-            manipulating platform activity is not permitted.
-        </p>
-
-        <p>You must not:</p>
-
-        <ul>
-            <li>Send unsolicited bulk messages.</li>
-            <li>Publish repetitive promotional content.</li>
-            <li>Use bots to create fake engagement.</li>
-            <li>Buy or sell followers, views, likes or reactions.</li>
-            <li>Use automated tools to manipulate matches or recommendations.</li>
-            <li>Distribute malicious links or harmful software.</li>
-            <li>Exploit platform features to disrupt other users.</li>
-            <li>Attempt to bypass technical restrictions or security controls.</li>
-        </ul>
-    </section>
-
-    <section id="intellectual-property">
-        <h2>11. Intellectual Property</h2>
-
-        <p>
-            Users must respect the copyright, trademarks and other
-            intellectual property rights of creators and rights holders.
-        </p>
-
-        <p>You must not:</p>
-
-        <ul>
-            <li>Upload copyrighted content without permission or another lawful basis.</li>
-            <li>Use another person's photographs or videos in a misleading way.</li>
-            <li>Distribute pirated movies, music or other protected content.</li>
-            <li>Use trademarks or branding to impersonate another business.</li>
-            <li>Claim ownership of content that belongs to someone else.</li>
-        </ul>
-
-        <p>
-            Rights holders may contact FaceXO to report content that they
-            believe infringes their rights.
-        </p>
-    </section>
-
-    <section id="messaging">
-        <h2>12. Private Messaging and Communication</h2>
-
-        <p>
-            Private messaging should be used responsibly and respectfully.
-        </p>
-
-        <p>Users must not use messages to:</p>
-
-        <ul>
-            <li>Threaten, harass or intimidate another person.</li>
-            <li>Send unwanted sexual material.</li>
-            <li>Solicit sexual content from minors.</li>
-            <li>Send phishing links or fraudulent offers.</li>
-            <li>Distribute malware or malicious files.</li>
-            <li>Blackmail or extort another user.</li>
-            <li>Repeatedly contact someone who has asked not to be contacted.</li>
-        </ul>
-
-        <p>
-            Users should report abusive messages through available reporting
-            tools. Reports should include relevant information to help us
-            review the concern.
-        </p>
+        <p>Users should be cautious when clicking unfamiliar links or sending money to people they have not independently verified.</p>
     </section>
 
     <section id="marketplace">
-        <h2>13. Marketplace Guidelines</h2>
+        <h2>11. Marketplace Guidelines</h2>
 
-        <p>
-            FaceXO Marketplace allows users to discover products, publish
-            listings and communicate with potential buyers and sellers.
-        </p>
+        <p>FaceXO's marketplace allows users to discover products, publish listings and communicate with buyers and sellers.</p>
 
-        <p>Marketplace users must:</p>
-
-        <ul>
-            <li>Provide accurate product descriptions.</li>
-            <li>Use genuine photographs or clearly identify illustrative images.</li>
-            <li>Represent product condition honestly.</li>
-            <li>Communicate respectfully with buyers and sellers.</li>
-            <li>Respect applicable consumer protection laws.</li>
-            <li>Remove or update listings when products are no longer available.</li>
-        </ul>
+        <p>Users are responsible for ensuring their listings are accurate, lawful and not misleading.</p>
 
         <p>You must not list or promote:</p>
 
         <ul>
-            <li>Stolen or counterfeit goods.</li>
-            <li>Illegal products or services.</li>
-            <li>Prohibited weapons or dangerous materials.</li>
+            <li>Illegal goods or services.</li>
+            <li>Stolen property.</li>
+            <li>Counterfeit products presented as genuine.</li>
+            <li>Weapons or prohibited dangerous items.</li>
+            <li>Illegal drugs or controlled substances.</li>
             <li>Products or services prohibited by applicable law.</li>
-            <li>Fraudulent or misleading offers.</li>
-            <li>Products that infringe another person's intellectual property rights.</li>
+            <li>Fraudulent or misleading products.</li>
+            <li>Products that exploit or endanger children.</li>
+            <li>Any other prohibited goods or services.</li>
         </ul>
 
-        <p>
-            FaceXO may remove listings or restrict marketplace access when
-            listings or user conduct violate these Guidelines.
-        </p>
+        <p>Marketplace users must:</p>
 
-        <p>
-            Users should independently verify sellers and products before
-            arranging purchases. FaceXO does not guarantee the quality,
-            authenticity or delivery of products listed by users.
-        </p>
+        <ul>
+            <li>Provide truthful product descriptions.</li>
+            <li>Use accurate photographs where possible.</li>
+            <li>Clearly communicate product condition.</li>
+            <li>Avoid misleading prices or product claims.</li>
+            <li>Treat buyers and sellers respectfully.</li>
+            <li>Avoid fraudulent transactions and deceptive conduct.</li>
+        </ul>
+
+        <h3>Marketplace Transactions</h3>
+
+        <p>FaceXO currently provides marketplace discovery and communication features but does not process or hold payments within the app.</p>
+
+        <p>Buyers and sellers arrange transactions outside FaceXO and are responsible for their own payment arrangements, delivery agreements and transaction decisions.</p>
+
+        <p>Users should exercise caution before making payments or sharing financial information with other users.</p>
+
+        <p>FaceXO may remove listings, restrict accounts or take other appropriate action against users involved in marketplace fraud or prohibited activity.</p>
     </section>
 
-    <section id="dating">
-        <h2>14. Dating and Matching Guidelines</h2>
+    <section id="copyright">
+        <h2>12. Copyright and Intellectual Property</h2>
 
-        <p>
-            FaceXO Dating and matching features are intended only for
-            eligible adults aged 18 and above.
-        </p>
+        <p>Users must respect the intellectual property rights of others.</p>
 
-        <p>Dating users must:</p>
+        <p>You must not upload, publish or distribute content that infringes another person's copyright, trademark or other intellectual property rights.</p>
 
-        <ul>
-            <li>Represent themselves honestly.</li>
-            <li>Respect other users' boundaries and decisions.</li>
-            <li>Communicate without pressure or intimidation.</li>
-            <li>Respect rejection and requests to stop communicating.</li>
-            <li>Avoid deceptive relationship or financial intentions.</li>
-            <li>Report suspicious or abusive dating behaviour.</li>
-        </ul>
-
-        <p>You must not:</p>
+        <p>Examples include:</p>
 
         <ul>
-            <li>Use dating features if you are under 18.</li>
-            <li>Misrepresent your age or identity.</li>
-            <li>Use dating features to solicit money through deception.</li>
-            <li>Harass or threaten people who decline contact.</li>
-            <li>Share intimate images without consent.</li>
-            <li>Exploit or manipulate other users.</li>
+            <li>Uploading copyrighted videos without permission.</li>
+            <li>Sharing music or photographs without appropriate rights.</li>
+            <li>Copying another creator's work and claiming it as your own.</li>
+            <li>Using protected business logos or trademarks in a misleading way.</li>
+            <li>Distributing pirated software or copyrighted material unlawfully.</li>
         </ul>
 
-        <p>
-            Dating and matching features are not a guarantee of identity,
-            compatibility, relationship success or personal safety.
-        </p>
+        <p>If you believe your intellectual property rights have been infringed, you may contact FaceXO through the support email provided in Section 25.</p>
+    </section>
+
+    <section id="content-quality">
+        <h2>13. Content Quality and Authenticity</h2>
+
+        <p>We encourage original, meaningful and authentic content.</p>
+
+        <p>You must not use FaceXO to publish:</p>
+
+        <ul>
+            <li>Misleading or deliberately deceptive content.</li>
+            <li>Manipulated content intended to defraud or seriously harm others.</li>
+            <li>Repeated irrelevant promotional material.</li>
+            <li>Content designed to impersonate official announcements.</li>
+            <li>False information presented to facilitate scams or cause harm.</li>
+            <li>Content that violates another person's privacy or legal rights.</li>
+        </ul>
+
+        <p>FaceXO may take action against accounts that repeatedly misuse the platform or disrupt the experience of other users.</p>
+    </section>
+
+    <section id="messages">
+        <h2>14. Private Messages and Communications</h2>
+
+        <p>Private messaging is intended to support communication between users.</p>
+
+        <p>The same Community Guidelines apply to private messages, voice notes and other direct communications.</p>
+
+        <p>You must not use private communications to:</p>
+
+        <ul>
+            <li>Send threats or abusive messages.</li>
+            <li>Harass or intimidate another user.</li>
+            <li>Distribute illegal content.</li>
+            <li>Send unsolicited sexually explicit material.</li>
+            <li>Request money through deception.</li>
+            <li>Share malicious links or attempt phishing.</li>
+            <li>Groom, exploit or endanger minors.</li>
+            <li>Engage in blackmail or extortion.</li>
+        </ul>
+
+        <p>Users can report inappropriate interactions through available reporting options.</p>
+    </section>
+
+    <section id="calls">
+        <h2>15. Voice and Video Calls</h2>
+
+        <p>FaceXO supports one-to-one voice and video calling.</p>
+
+        <p>Users must not use calls to:</p>
+
+        <ul>
+            <li>Threaten, harass or intimidate others.</li>
+            <li>Display illegal or exploitative material.</li>
+            <li>Engage in non-consensual sexual behaviour.</li>
+            <li>Record or distribute another person's private call content without appropriate consent.</li>
+            <li>Exploit or endanger minors.</li>
+            <li>Conduct fraudulent or deceptive activities.</li>
+        </ul>
+
+        <p>Always respect another person's decision to end a call.</p>
+
+        <p>FaceXO does not currently offer group calling.</p>
     </section>
 
     <section id="broadcasting">
-        <h2>15. Live Broadcasting and Video Content</h2>
+        <h2>16. Live Broadcasting Guidelines</h2>
 
-        <p>
-            Users who publish videos or conduct live broadcasts must follow
-            these Community Guidelines.
-        </p>
+        <p>FaceXO allows users to broadcast live video content.</p>
 
-        <p>During broadcasts and video sharing, users must not:</p>
+        <p>Broadcasters are responsible for the content they transmit.</p>
+
+        <p>Live broadcasts must not contain:</p>
 
         <ul>
-            <li>Broadcast child exploitation or sexual abuse material.</li>
-            <li>Promote violence or serious physical harm.</li>
-            <li>Harass or threaten individuals.</li>
-            <li>Broadcast non-consensual intimate content.</li>
-            <li>Reveal private information to intimidate or expose someone.</li>
-            <li>Promote illegal activity.</li>
-            <li>Broadcast content that infringes intellectual property rights.</li>
-            <li>Use broadcasts to conduct scams or fraudulent promotions.</li>
+            <li>Child sexual exploitation or abuse.</li>
+            <li>Sexual violence or exploitation.</li>
+            <li>Credible threats of violence.</li>
+            <li>Promotion of terrorism or violent extremism.</li>
+            <li>Dangerous activities intended to cause serious harm.</li>
+            <li>Non-consensual intimate content.</li>
+            <li>Illegal activities or content that violates applicable law.</li>
+            <li>Harassment or targeted abuse.</li>
         </ul>
 
-        <p>
-            Users should obtain permission before recording or broadcasting
-            identifiable people where consent is required by law.
-        </p>
+        <p>Broadcasters must respect the privacy and rights of people appearing in their broadcasts.</p>
 
-        <p>
-            FaceXO may restrict, interrupt or end a broadcast that violates
-            these Guidelines or creates a safety risk.
-        </p>
+        <p>FaceXO may stop, restrict or remove a broadcast that violates these Guidelines or creates a safety risk.</p>
+
+        <p>Where a third-party streaming provider is used, that provider's rules and policies may also apply.</p>
+
+        <p>FaceXO currently supports broadcast-style live streaming and does not offer interactive multi-guest live streaming.</p>
     </section>
 
-    <section id="misinformation">
-        <h2>16. Misleading and Harmful Information</h2>
+    <section id="self-harm">
+        <h2>17. Self-Harm and Suicide Prevention</h2>
 
-        <p>
-            Users should share information responsibly and avoid content
-            that could cause serious real-world harm.
-        </p>
+        <p>FaceXO does not allow content that encourages, instructs or promotes suicide or self-harm.</p>
+
+        <p>Users must not:</p>
+
+        <ul>
+            <li>Encourage another person to harm themselves.</li>
+            <li>Promote suicide as a solution.</li>
+            <li>Share instructions intended to facilitate self-harm.</li>
+            <li>Encourage dangerous challenges involving self-injury.</li>
+            <li>Exploit vulnerable people through self-harm-related content.</li>
+        </ul>
+
+        <p>Users expressing distress or suicidal thoughts should be treated with compassion and respect.</p>
+
+        <p>Where there is an immediate risk of harm, users should contact local emergency services or appropriate support organisations.</p>
+    </section>
+
+    <section id="illegal-activities">
+        <h2>18. Dangerous Organisations and Illegal Activities</h2>
+
+        <p>FaceXO must not be used to organise, promote or facilitate illegal activities.</p>
 
         <p>Prohibited conduct includes:</p>
 
         <ul>
-            <li>Impersonating public authorities or emergency services.</li>
-            <li>Publishing fraudulent emergency alerts.</li>
-            <li>Promoting dangerous health misinformation likely to cause harm.</li>
-            <li>Creating deceptive content intended to cause panic or violence.</li>
-            <li>Misleading users about the identity or purpose of an account.</li>
+            <li>Terrorist recruitment or support for violent extremist activity.</li>
+            <li>Human trafficking or exploitation.</li>
+            <li>Drug trafficking.</li>
+            <li>Organised criminal activity.</li>
+            <li>Financial fraud and money laundering.</li>
+            <li>Sale of illegal weapons.</li>
+            <li>Encouraging or coordinating violent crimes.</li>
         </ul>
-    </section>
 
-    <section id="accounts">
-        <h2>17. Account Integrity</h2>
-
-        <p>
-            Users are responsible for maintaining accurate account
-            information and protecting their login credentials.
-        </p>
-
-        <p>You must not:</p>
-
-        <ul>
-            <li>Impersonate another individual or organisation.</li>
-            <li>Create accounts for fraudulent or abusive purposes.</li>
-            <li>Use another person's account without permission.</li>
-            <li>Sell, rent or transfer your account without authorisation.</li>
-            <li>Create replacement accounts to evade enforcement actions.</li>
-            <li>Provide false age or identity information to access restricted features.</li>
-        </ul>
+        <p>We may preserve relevant information and report suspected unlawful conduct to appropriate authorities where required or permitted by law.</p>
     </section>
 
     <section id="reporting">
-        <h2>18. Reporting and Blocking</h2>
+        <h2>19. Reporting Content and Users</h2>
 
-        <p>
-            Users are encouraged to report content, accounts or behaviour
-            that they believe violates these Guidelines.
-        </p>
+        <p>If you encounter content or behaviour that violates these Guidelines, please report it.</p>
 
-        <p>Where available, users may report:</p>
+        <p>Depending on the app version and available functionality, you may be able to report:</p>
 
         <ul>
-            <li>Posts, photographs and videos.</li>
-            <li>Reels and other shared content.</li>
-            <li>Private messages.</li>
-            <li>User profiles and accounts.</li>
+            <li>User profiles.</li>
+            <li>Posts and comments.</li>
+            <li>Photographs and videos.</li>
             <li>Marketplace listings.</li>
+            <li>Private messages.</li>
+            <li>Dating profiles and interactions.</li>
             <li>Live broadcasts.</li>
-            <li>Harassment, scams or other harmful conduct.</li>
+            <li>Other inappropriate activity.</li>
         </ul>
 
-        <p>
-            Users may also use available blocking and privacy controls to
-            limit unwanted interactions.
-        </p>
+        <p>When submitting a report, provide accurate information and explain why you believe the content or account violates our rules.</p>
 
-        <p>
-            Reports should be made honestly and in good faith. Deliberately
-            false or malicious reports may result in account restrictions.
-        </p>
+        <p>Reports may be reviewed by authorised moderation personnel. We may request additional information where necessary.</p>
 
-        <p>
-            If someone is in immediate danger, contact the appropriate
-            emergency services or local authorities.
-        </p>
+        <p>Please do not submit false, misleading or malicious reports.</p>
+
+        <h3>Urgent Safety Concerns</h3>
+
+        <p>If you believe someone is in immediate danger, contact the appropriate local emergency services. Do not rely solely on an in-app report for emergencies.</p>
     </section>
 
-    <section id="moderation">
-        <h2>19. Content Moderation and Enforcement</h2>
+    <section id="blocking">
+        <h2>20. Blocking and Protecting Yourself</h2>
 
-        <p>
-            FaceXO may review reported content and activity to help protect
-            users and enforce these Guidelines.
-        </p>
+        <p>Where available, FaceXO provides tools to help users manage unwanted interactions.</p>
 
-        <p>
-            Reviews may involve user reports, human review, automated tools
-            and other reasonable moderation methods. Automated systems may
-            make mistakes, and decisions may be reviewed where appropriate.
-        </p>
-
-        <p>Depending on the seriousness of a violation, FaceXO may:</p>
+        <p>These may include:</p>
 
         <ul>
-            <li>Remove content.</li>
-            <li>Restrict access to content.</li>
-            <li>Apply warnings or content restrictions.</li>
-            <li>Remove marketplace listings.</li>
-            <li>Restrict or end live broadcasts.</li>
-            <li>Limit access to certain features.</li>
-            <li>Temporarily suspend accounts.</li>
-            <li>Permanently disable accounts.</li>
-            <li>Preserve relevant information where necessary for safety or legal reasons.</li>
-            <li>Report suspected unlawful activity to appropriate authorities where required or appropriate.</li>
+            <li>Blocking another user.</li>
+            <li>Reporting inappropriate content.</li>
+            <li>Managing privacy settings.</li>
+            <li>Restricting unwanted communications.</li>
+            <li>Adjusting account visibility.</li>
+            <li>Managing notifications.</li>
         </ul>
 
-        <p>
-            Enforcement decisions may take into account the seriousness of
-            the conduct, potential harm, repeat violations, available
-            evidence and applicable legal requirements.
-        </p>
+        <p>Blocking someone helps limit unwanted interactions but does not necessarily remove content that the person has already shared or saved outside FaceXO.</p>
 
-        <p>
-            Serious violations, particularly those involving child safety,
-            exploitation, threats or serious abuse, may result in immediate
-            restrictions or account termination.
-        </p>
+        <p>We encourage users to use available safety controls whenever they feel uncomfortable or threatened.</p>
+    </section>
+
+    <section id="enforcement">
+        <h2>21. Enforcement and Account Restrictions</h2>
+
+        <p>FaceXO may take action when users violate these Community Guidelines, our Terms of Service or applicable laws.</p>
+
+        <p>Depending on the seriousness and frequency of the violation, actions may include:</p>
+
+        <ol>
+            <li>Removing or restricting prohibited content.</li>
+            <li>Issuing a warning.</li>
+            <li>Temporarily restricting certain account features.</li>
+            <li>Suspending an account.</li>
+            <li>Disabling access to specific features.</li>
+            <li>Permanently terminating an account.</li>
+            <li>Reporting suspected illegal activity to relevant authorities where appropriate or required.</li>
+        </ol>
+
+        <p>Serious violations involving child exploitation, credible threats, fraud, violence or other significant safety risks may result in immediate suspension or termination without a prior warning.</p>
+
+        <p>We consider the nature of the violation, its severity, the risk to users, previous violations and any relevant context when deciding what action to take.</p>
     </section>
 
     <section id="appeals">
-        <h2>20. Appeals and Reviews</h2>
+        <h2>22. Appeals and Complaints</h2>
 
-        <p>
-            If you believe that FaceXO has removed your content or restricted
-            your account incorrectly, you may request a review.
-        </p>
+        <p>If you believe FaceXO has incorrectly removed your content, restricted a feature or suspended your account, you may contact us to request a review.</p>
 
-        <p>
-            When contacting us, include:
-        </p>
+        <p>Your appeal should include:</p>
 
         <ul>
-            <li>Your FaceXO username or account identifier.</li>
-            <li>A description of the decision you wish to challenge.</li>
-            <li>The reason you believe the decision was incorrect.</li>
-            <li>Any relevant supporting information.</li>
+            <li>Your FaceXO username or account details.</li>
+            <li>A description of the action taken.</li>
+            <li>Why you believe the decision was incorrect.</li>
+            <li>Any relevant information supporting your appeal.</li>
         </ul>
 
-        <p>
-            Appeals can be submitted using the contact information below.
-            We will consider reasonable review requests and communicate
-            an outcome where appropriate.
-        </p>
+        <p>Appeals will be reviewed where reasonably possible by authorised personnel.</p>
 
-        <p>
-            Submitting an appeal does not guarantee that a decision will
-            be reversed.
-        </p>
+        <p>We may maintain a restriction where the original decision was appropriate under these Guidelines, our Terms of Service or applicable law.</p>
+
+        <p><strong>Appeals and complaints email:</strong></p>
+
+        <p><a href="mailto:support@facexo.com">support@facexo.com</a></p>
+    </section>
+
+    <section id="commitment">
+        <h2>23. Our Commitment to a Safer Community</h2>
+
+        <p>FaceXO is committed to maintaining a platform where users can communicate, share content, discover opportunities and build meaningful connections.</p>
+
+        <p>We may improve our moderation systems, safety controls and reporting processes as the platform develops.</p>
+
+        <p>We encourage every user to contribute to a positive environment by acting responsibly, respecting others and reporting harmful activity.</p>
+    </section>
+
+    <section id="changes">
+        <h2>24. Changes to These Community Guidelines</h2>
+
+        <p>We may update these Community Guidelines as FaceXO evolves, new features are introduced or legal requirements change.</p>
+
+        <p>When we make changes, we will update the Last Updated date at the top of this document.</p>
+
+        <p>Where appropriate, we may notify users through the application, website or other suitable communication channels.</p>
+
+        <p>Continued use of FaceXO after updated Guidelines take effect constitutes acceptance of the revised rules, subject to applicable law.</p>
     </section>
 
     <section id="contact">
-        <h2>21. Contact Information</h2>
+        <h2>25. Contact Information</h2>
 
-        <p>
-            If you have questions about these Community Guidelines, want
-            to report a safety concern, or wish to appeal a moderation
-            decision, contact us:
-        </p>
+        <p>For questions, reports, appeals or concerns about these Community Guidelines, contact:</p>
 
-        <div class="notice">
+        <div class="contact-details">
+
             <p><strong>Company:</strong> FaceXO Innovations Limited</p>
 
             <p><strong>Application:</strong> FaceXO</p>
 
-            <p>
-                <strong>Website:</strong>
-                <a href="https://facexo.com" target="_blank" rel="noopener noreferrer">
-                    https://facexo.com
-                </a>
+            <p><strong>Support Email:</strong>
+                <a href="mailto:support@facexo.com">support@facexo.com</a>
             </p>
 
-            <p>
-                <strong>Email:</strong>
-                <a href="mailto:support@facexo.com">
-                    support@facexo.com
-                </a>
+            <p><strong>Website:</strong>
+                <a href="https://www.facexo.com" target="_blank" rel="noopener noreferrer">https://www.facexo.com</a>
             </p>
 
-            <p><strong>Address:</strong> 24-14 Street, Nchanga South, Chingola, Zambia</p>
+            <p><strong>Registered Business Address:</strong>
+                24-14 Street, Nchanga South, Chingola, Zambia
+            </p>
+
         </div>
-
-        <p>
-            By using FaceXO, you agree to follow these Community Guidelines
-            together with our Terms of Service and Privacy Policy.
-        </p>
     </section>
 
     <footer>
-        <p>
-            &copy; 2026 FaceXO Innovations Limited. All rights reserved.
-        </p>
-
-        <p>
-            FaceXO Community Guidelines
-        </p>
+        <p>&copy; 2026 FaceXO Innovations Limited. All Rights Reserved.</p>
+        <p>Building a safer and more respectful community.</p>
     </footer>
 
-</div>
+</main>
 
 </body>
 </html>
+```
